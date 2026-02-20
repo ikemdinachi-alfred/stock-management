@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Beans",
+    "quantity": 6,
+    "price": 950,
+    "category": "Food"
+  },
+  {
+    "id": "2",
+    "name": "Yam",
+    "quantity": 7,
+    "price": 2000,
+    "category": "Food"
+  },
+  {
+    "id": "3",
+    "name": "Detol",
+    "quantity": 9,
+    "price": 3000,
+    "category": "Health"
+  },
+  {
+    "id": "6",
+    "name": "Paints",
+    "category": "House",
+    "quantity": 9,
+    "price": 70000
+  },
+  {
+    "id": "4",
+    "name": "Banana",
+    "category": "Fruits",
+    "quantity": 4,
+    "price": 700
+  },
+  {
+    "id": "5",
+    "name": "CaseFile",
+    "category": "Commission",
+    "quantity": 3,
+    "price": 8000
+  }
+]
