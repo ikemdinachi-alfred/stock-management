@@ -14,10 +14,7 @@
   "devDependencies": {
     "concurrently": "^9.2.1",
     "electron": "^40.4.1",
+    "electron-builder": "^26.8.1",
     "wait-on": "^9.0.4"
-  },
-  "dependencies": {
-    "@mui/x-date-pickers": "^8.27.0",
-    "dayjs": "^1.11.19"
   }
 }
